@@ -1,7 +1,7 @@
 {
-  "versionCode": 194,
+  "versionCode": 198,
   "versionName": "1.25.0",
-  "apkUrl": "https://github.com/DolphinSB1/renxie-grammar-audio/releases/download/app-vc194/renxie-hsk-1.25.0-qa024-searchtest-vc194-signed.apk",
-  "sha256": "006d6d630a8751b65dfd4eb037a7c0a4664b372fccdc891ceb52f4db7d2fe234",
-  "notes": "vc194"
+  "apkUrl": "https://github.com/DolphinSB1/renxie-grammar-audio/releases/download/app-vc198/renxie-hsk-1.25.0-qa024-searchtest-vc198-signed.apk",
+  "sha256": "c9a15739c497a7e586b20af0c72c7a9bec0c1edd56bee722f4893a666cbd09ea",
+  "notes": "vc198"
 }

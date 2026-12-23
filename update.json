@@ -1,12 +1,12 @@
 {
-  "versionCode": 235,
-  "versionName": "1.25.0",
-  "apkUrl": "https://github.com/DolphinSB1/renxie-grammar-audio/releases/download/app-vc235/renxie-hsk-1.25.0-qa024-searchtest-vc235-signed.apk",
-  "sha256": "cb8cfc37b5b6f700f35ef69f81203e7f70861028cb954695cf5e15577f65a098",
-  "notes": "Renxie HSK 1.25.0 (vc235)\n\nЧто нового:\n• После ошибки в упражнениях появляется подробный разбор: ваш ответ, правильный ответ, почему ответ неверный, правило и ссылки «Повторить тему».\n• Разбор ошибок работает в уроках, грамматике, тренажёрах, аудировании, произношении (тоны), прописи, карточках повторения и контрольном практикуме.\n• Панда-учитель с указкой объясняет ошибку; иногда она по-доброму сердится.\n• Перерисованы 56 картинок раздела «Экзамен» — они стали крупнее и понятнее.",
-  "contentVersion": 235,
+  "versionCode": 236,
+  "versionName": "1.26.0",
+  "apkUrl": "https://github.com/DolphinSB1/renxie-grammar-audio/releases/download/app-vc236/renxie-hsk-1.26.0-qa024-searchtest-vc236-signed.apk",
+  "sha256": "83e3b3898920f87fa1bedd6039d74b0a234e07effcdee256efcbdd6db94b9fe7",
+  "notes": "Renxie HSK 1.26.0 (vc236)\n\nЧто нового:\n• Тематические уроки HSK 5 (41 урок) и HSK 6 (46 уроков) по новому стандарту HSK 3.0 с живыми диалогами, текстами, грамматикой и тренажёром ошибок.\n• Исправлена работа «Моста HSK 2.0 → HSK 3.0»: диагностика уровня, переход к настройке базы HSK 2.0 и точный расчёт новых слов по официальной программе HSK 3.0.",
+  "contentVersion": 236,
   "minNativeVersionCode": 201,
   "nativeFingerprint": "e00c820f8af69a1a51b0ef26966302091dc1f5d35db24d61e2c4d6b194453e43",
-  "contentManifestUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v235/content-manifest.json.gz",
-  "contentFilesBaseUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v235/files/"
+  "contentManifestUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v236/content-manifest.json.gz",
+  "contentFilesBaseUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v236/files/"
 }

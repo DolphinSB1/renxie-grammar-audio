@@ -1,12 +1,12 @@
 {
-  "versionCode": 232,
+  "versionCode": 234,
   "versionName": "1.25.0",
-  "apkUrl": "https://github.com/DolphinSB1/renxie-grammar-audio/releases/download/app-vc232/renxie-hsk-1.25.0-qa024-searchtest-vc232-signed.apk",
-  "sha256": "af779c026153b76710d3576775639295e0ff6e7790fe5129357686d662371fe7",
-  "notes": "vc232",
-  "contentVersion": 232,
+  "apkUrl": "https://github.com/DolphinSB1/renxie-grammar-audio/releases/download/app-vc234/renxie-hsk-1.25.0-qa024-searchtest-vc234-signed.apk",
+  "sha256": "0d6550bbb68011a7eff402f881ab77f10c7337f1245f86b35d500b9b29278dc0",
+  "notes": "vc234",
+  "contentVersion": 234,
   "minNativeVersionCode": 201,
   "nativeFingerprint": "e00c820f8af69a1a51b0ef26966302091dc1f5d35db24d61e2c4d6b194453e43",
-  "contentManifestUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v232/content-manifest.json.gz",
-  "contentFilesBaseUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v232/files/"
+  "contentManifestUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v234/content-manifest.json.gz",
+  "contentFilesBaseUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v234/files/"
 }

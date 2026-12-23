@@ -1,12 +1,12 @@
 {
-  "versionCode": 234,
+  "versionCode": 235,
   "versionName": "1.25.0",
-  "apkUrl": "https://github.com/DolphinSB1/renxie-grammar-audio/releases/download/app-vc234/renxie-hsk-1.25.0-qa024-searchtest-vc234-signed.apk",
-  "sha256": "0d6550bbb68011a7eff402f881ab77f10c7337f1245f86b35d500b9b29278dc0",
-  "notes": "vc234",
-  "contentVersion": 234,
+  "apkUrl": "https://github.com/DolphinSB1/renxie-grammar-audio/releases/download/app-vc235/renxie-hsk-1.25.0-qa024-searchtest-vc235-signed.apk",
+  "sha256": "cb8cfc37b5b6f700f35ef69f81203e7f70861028cb954695cf5e15577f65a098",
+  "notes": "Renxie HSK 1.25.0 (vc235)\n\nЧто нового:\n• После ошибки в упражнениях появляется подробный разбор: ваш ответ, правильный ответ, почему ответ неверный, правило и ссылки «Повторить тему».\n• Разбор ошибок работает в уроках, грамматике, тренажёрах, аудировании, произношении (тоны), прописи, карточках повторения и контрольном практикуме.\n• Панда-учитель с указкой объясняет ошибку; иногда она по-доброму сердится.\n• Перерисованы 56 картинок раздела «Экзамен» — они стали крупнее и понятнее.",
+  "contentVersion": 235,
   "minNativeVersionCode": 201,
   "nativeFingerprint": "e00c820f8af69a1a51b0ef26966302091dc1f5d35db24d61e2c4d6b194453e43",
-  "contentManifestUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v234/content-manifest.json.gz",
-  "contentFilesBaseUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v234/files/"
+  "contentManifestUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v235/content-manifest.json.gz",
+  "contentFilesBaseUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v235/files/"
 }

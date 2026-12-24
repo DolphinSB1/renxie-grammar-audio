@@ -1,12 +1,12 @@
 {
-  "versionCode": 236,
-  "versionName": "1.26.0",
-  "apkUrl": "https://github.com/DolphinSB1/renxie-grammar-audio/releases/download/app-vc236/renxie-hsk-1.26.0-qa024-searchtest-vc236-signed.apk",
-  "sha256": "83e3b3898920f87fa1bedd6039d74b0a234e07effcdee256efcbdd6db94b9fe7",
-  "notes": "Renxie HSK 1.26.0 (vc236)\n\nЧто нового:\n• Тематические уроки HSK 5 (41 урок) и HSK 6 (46 уроков) по новому стандарту HSK 3.0 с живыми диалогами, текстами, грамматикой и тренажёром ошибок.\n• Исправлена работа «Моста HSK 2.0 → HSK 3.0»: диагностика уровня, переход к настройке базы HSK 2.0 и точный расчёт новых слов по официальной программе HSK 3.0.",
-  "contentVersion": 236,
+  "versionCode": 237,
+  "versionName": "1.27.0",
+  "apkUrl": "https://github.com/DolphinSB1/renxie-grammar-audio/releases/download/app-vc237/renxie-hsk-1.27.0-qa024-searchtest-vc237-signed.apk",
+  "sha256": "ecc5e3e06767faaa20b9723a335e233a4a250bd93a4a4851a30bc067bb843a75",
+  "notes": "Renxie HSK 1.27.0 (vc237)\n\nЧто нового:\n• Более живые и плавные анимации: кнопки мягко нажимаются, как клавиши, а карточки, полосы прогресса и экран завершения урока откликаются аккуратнее.\n• Эффекты спокойные и не отвлекают от учёбы; при включённой экономии ресурсов или отключённой анимации они выключаются.",
+  "contentVersion": 237,
   "minNativeVersionCode": 201,
   "nativeFingerprint": "e00c820f8af69a1a51b0ef26966302091dc1f5d35db24d61e2c4d6b194453e43",
-  "contentManifestUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v236/content-manifest.json.gz",
-  "contentFilesBaseUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v236/files/"
+  "contentManifestUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v237/content-manifest.json.gz",
+  "contentFilesBaseUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v237/files/"
 }

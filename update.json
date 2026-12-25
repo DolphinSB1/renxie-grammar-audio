@@ -1,12 +1,12 @@
 {
-  "versionCode": 237,
-  "versionName": "1.27.0",
-  "apkUrl": "https://github.com/DolphinSB1/renxie-grammar-audio/releases/download/app-vc237/renxie-hsk-1.27.0-qa024-searchtest-vc237-signed.apk",
-  "sha256": "ecc5e3e06767faaa20b9723a335e233a4a250bd93a4a4851a30bc067bb843a75",
-  "notes": "Renxie HSK 1.27.0 (vc237)\n\nЧто нового:\n• Более живые и плавные анимации: кнопки мягко нажимаются, как клавиши, а карточки, полосы прогресса и экран завершения урока откликаются аккуратнее.\n• Эффекты спокойные и не отвлекают от учёбы; при включённой экономии ресурсов или отключённой анимации они выключаются.",
-  "contentVersion": 237,
+  "versionCode": 238,
+  "versionName": "1.28.0",
+  "apkUrl": "https://github.com/DolphinSB1/renxie-grammar-audio/releases/download/app-vc238/renxie-hsk-1.28.0-qa024-searchtest-vc238-signed.apk",
+  "sha256": "acbf5925089cc25a8367db3cfb49dc998d4e03df8db4e960b668d87ee0aa8ec5",
+  "notes": "Renxie HSK 1.28.0 (vc238)\n\nЧто нового:\n• Ошибки теперь выделяются красным во всех тренировках: неверный вариант, разбор ответа и кнопка «Снова» в карточках.\n• Панда стала живее: дышит, моргает, реагирует на верный и неверный ответ и радуется, если на неё нажать.\n• Эффекты стали чётче и заметнее, при этом сохранён стиль «Нефритового сада».\n• Новые картинки в разделе «Уроки»: «Чтение», «Письмо» и уроки HSK 5–6.\n• При включённой экономии ресурсов или отключённой анимации эффекты выключаются, а красная подсветка ошибок и новые картинки остаются.",
+  "contentVersion": 238,
   "minNativeVersionCode": 201,
   "nativeFingerprint": "e00c820f8af69a1a51b0ef26966302091dc1f5d35db24d61e2c4d6b194453e43",
-  "contentManifestUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v237/content-manifest.json.gz",
-  "contentFilesBaseUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v237/files/"
+  "contentManifestUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v238/content-manifest.json.gz",
+  "contentFilesBaseUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v238/files/"
 }

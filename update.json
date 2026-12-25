@@ -1,12 +1,12 @@
 {
-  "versionCode": 238,
-  "versionName": "1.28.0",
-  "apkUrl": "https://github.com/DolphinSB1/renxie-grammar-audio/releases/download/app-vc238/renxie-hsk-1.28.0-qa024-searchtest-vc238-signed.apk",
-  "sha256": "acbf5925089cc25a8367db3cfb49dc998d4e03df8db4e960b668d87ee0aa8ec5",
-  "notes": "Renxie HSK 1.28.0 (vc238)\n\nЧто нового:\n• Ошибки теперь выделяются красным во всех тренировках: неверный вариант, разбор ответа и кнопка «Снова» в карточках.\n• Панда стала живее: дышит, моргает, реагирует на верный и неверный ответ и радуется, если на неё нажать.\n• Эффекты стали чётче и заметнее, при этом сохранён стиль «Нефритового сада».\n• Новые картинки в разделе «Уроки»: «Чтение», «Письмо» и уроки HSK 5–6.\n• При включённой экономии ресурсов или отключённой анимации эффекты выключаются, а красная подсветка ошибок и новые картинки остаются.",
-  "contentVersion": 238,
-  "minNativeVersionCode": 201,
-  "nativeFingerprint": "e00c820f8af69a1a51b0ef26966302091dc1f5d35db24d61e2c4d6b194453e43",
-  "contentManifestUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v238/content-manifest.json.gz",
-  "contentFilesBaseUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v238/files/"
+  "versionCode": 245,
+  "versionName": "1.32.0",
+  "apkUrl": "https://github.com/DolphinSB1/renxie-grammar-audio/releases/download/app-vc245/renxie-hsk-1.32.0-qa024-searchtest-vc245-signed.apk",
+  "sha256": "b79599e5a070d993d97b8a56e1729ab4ab6c212e4bdf62b1b093bc5de5c472df",
+  "notes": "Renxie HSK 1.32.0 (vc245)\n\nЧто нового:\n• Новая панда: больше анимаций и реакций в Практике — радость, прыжки от счастья, милая злость при ошибках и праздничный фейерверк.\n• Исправлен раздел «Профиль», который мог открываться белым экраном.\n• Обновлён онлайн-словарь: поиск, сохранение найденного слова и карточка с прописью иероглифа.\n• Озвучка в уроках: кнопка слова и кнопка примера больше не подсвечиваются одновременно.\n• Улучшения интерфейса: бейдж уровня, нижний отступ на Главной и уведомления об обновлениях.",
+  "contentVersion": 245,
+  "minNativeVersionCode": 245,
+  "nativeFingerprint": "2a11d3901c35d1a19a3d6d743f41597882d8c6724463b229a25695370bcf361d",
+  "contentManifestUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v245/content-manifest.json.gz",
+  "contentFilesBaseUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v245/files/"
 }

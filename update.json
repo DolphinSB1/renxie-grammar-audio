@@ -1,12 +1,12 @@
 {
-  "versionCode": 245,
+  "versionCode": 249,
   "versionName": "1.32.0",
-  "apkUrl": "https://github.com/DolphinSB1/renxie-grammar-audio/releases/download/app-vc245/renxie-hsk-1.32.0-qa024-searchtest-vc245-signed.apk",
-  "sha256": "b79599e5a070d993d97b8a56e1729ab4ab6c212e4bdf62b1b093bc5de5c472df",
-  "notes": "Renxie HSK 1.32.0 (vc245)\n\nЧто нового:\n• Новая панда: больше анимаций и реакций в Практике — радость, прыжки от счастья, милая злость при ошибках и праздничный фейерверк.\n• Исправлен раздел «Профиль», который мог открываться белым экраном.\n• Обновлён онлайн-словарь: поиск, сохранение найденного слова и карточка с прописью иероглифа.\n• Озвучка в уроках: кнопка слова и кнопка примера больше не подсвечиваются одновременно.\n• Улучшения интерфейса: бейдж уровня, нижний отступ на Главной и уведомления об обновлениях.",
-  "contentVersion": 245,
-  "minNativeVersionCode": 245,
-  "nativeFingerprint": "2a11d3901c35d1a19a3d6d743f41597882d8c6724463b229a25695370bcf361d",
-  "contentManifestUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v245/content-manifest.json.gz",
-  "contentFilesBaseUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v245/files/"
+  "apkUrl": "https://github.com/DolphinSB1/renxie-grammar-audio/releases/download/app-vc249/renxie-hsk-1.32.0-qa024-searchtest-vc249-signed.apk",
+  "sha256": "0f016225bfdbf62fb5c3903c6ff063bf0b8575e81989936fcce68a9cb2a3ee16",
+  "notes": "Renxie HSK 1.32.0 (vc249)\n\nЧто нового:\n• Пробный доступ на 3 часа и платные Pro-ключи; после окончания срока остаётся базовый бесплатный режим. Ранее выданные бета-ключи сохраняются.\n• Новая редакция публичной оферты; исправлен краш после экрана оферты.\n• Озвучка: нейронный голос в «Практика → Грамматика» и исправления звука в «Аудирование урока».\n• Практика: неверный ответ больше не исчезает, в разборе панды-тренера показывается слово вместо технического ID, исправлены фильтры в «Сочинения HSK 3–4».\n• «Учить слова» урока показывает только слова этого урока; исправлена вёрстка кнопки на Главной.\n• Ссылки Telegram и Instagram открываются в приложении Telegram/Instagram или браузере.\n• Импорт и экспорт колод Anki в форматах .apkg и .txt/.tsv, помимо JSON.",
+  "contentVersion": 249,
+  "minNativeVersionCode": 249,
+  "nativeFingerprint": "39dd26b9edf9bda617789dd5f6f972fa106c9ff1977593e4c49f91ff4821ca9a",
+  "contentManifestUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v249/content-manifest.json.gz",
+  "contentFilesBaseUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v249/files/"
 }

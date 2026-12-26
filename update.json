@@ -1,12 +1,12 @@
 {
-  "versionCode": 249,
+  "versionCode": 250,
   "versionName": "1.32.0",
-  "apkUrl": "https://github.com/DolphinSB1/renxie-grammar-audio/releases/download/app-vc249/renxie-hsk-1.32.0-qa024-searchtest-vc249-signed.apk",
-  "sha256": "0f016225bfdbf62fb5c3903c6ff063bf0b8575e81989936fcce68a9cb2a3ee16",
-  "notes": "Renxie HSK 1.32.0 (vc249)\n\nЧто нового:\n• Пробный доступ на 3 часа и платные Pro-ключи; после окончания срока остаётся базовый бесплатный режим. Ранее выданные бета-ключи сохраняются.\n• Новая редакция публичной оферты; исправлен краш после экрана оферты.\n• Озвучка: нейронный голос в «Практика → Грамматика» и исправления звука в «Аудирование урока».\n• Практика: неверный ответ больше не исчезает, в разборе панды-тренера показывается слово вместо технического ID, исправлены фильтры в «Сочинения HSK 3–4».\n• «Учить слова» урока показывает только слова этого урока; исправлена вёрстка кнопки на Главной.\n• Ссылки Telegram и Instagram открываются в приложении Telegram/Instagram или браузере.\n• Импорт и экспорт колод Anki в форматах .apkg и .txt/.tsv, помимо JSON.",
-  "contentVersion": 249,
+  "apkUrl": "https://github.com/DolphinSB1/renxie-grammar-audio/releases/download/app-vc250/renxie-hsk-1.32.0-qa024-searchtest-vc250-signed.apk",
+  "sha256": "ff9bfe77693e12b00b79972f2f80d58d3f7393a6088c7cd29892c2032a9b4b7b",
+  "notes": "Renxie HSK 1.32.0 (vc250)\n\nЧто нового:\n• Грамматика HSK 3.0: исправлены 46 карточек и добавлено 6 новых, всего 727 карточек.\n• Формулы и объяснения приведены в соответствие с официальной программой нового HSK 3.0.\n• Старые ID карточек, их порядок и привязки к урокам сохранены.",
+  "contentVersion": 250,
   "minNativeVersionCode": 249,
   "nativeFingerprint": "39dd26b9edf9bda617789dd5f6f972fa106c9ff1977593e4c49f91ff4821ca9a",
-  "contentManifestUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v249/content-manifest.json.gz",
-  "contentFilesBaseUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v249/files/"
+  "contentManifestUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v250/content-manifest.json.gz",
+  "contentFilesBaseUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v250/files/"
 }

@@ -1,12 +1,12 @@
 {
-  "versionCode": 250,
+  "versionCode": 252,
   "versionName": "1.32.0",
-  "apkUrl": "https://github.com/DolphinSB1/renxie-grammar-audio/releases/download/app-vc250/renxie-hsk-1.32.0-qa024-searchtest-vc250-signed.apk",
-  "sha256": "ff9bfe77693e12b00b79972f2f80d58d3f7393a6088c7cd29892c2032a9b4b7b",
-  "notes": "Renxie HSK 1.32.0 (vc250)\n\nЧто нового:\n• Грамматика HSK 3.0: исправлены 46 карточек и добавлено 6 новых, всего 727 карточек.\n• Формулы и объяснения приведены в соответствие с официальной программой нового HSK 3.0.\n• Старые ID карточек, их порядок и привязки к урокам сохранены.",
-  "contentVersion": 250,
-  "minNativeVersionCode": 249,
-  "nativeFingerprint": "39dd26b9edf9bda617789dd5f6f972fa106c9ff1977593e4c49f91ff4821ca9a",
-  "contentManifestUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v250/content-manifest.json.gz",
-  "contentFilesBaseUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v250/files/"
+  "apkUrl": "https://github.com/DolphinSB1/renxie-grammar-audio/releases/download/app-vc252/renxie-hsk-1.32.0-qa024-searchtest-vc252-signed.apk",
+  "sha256": "3ef94402473a71b34c4766a9012e1b2e010a7d959d545619f40c458a2e1f7a1b",
+  "notes": "Renxie HSK 1.32.0 (vc252)\n\nЧто нового:\n• Полная обновлённая озвучка (-12%, 0 пропусков) и двухголосые диалоги HSK 1–6.\n• В Настройках добавлен раздел «Озвучка и память»: выбор голоса, загрузка паков по желанию и удаление в 1 клик.\n• Отключена автозагрузка длинных аудиообзоров грамматики в фоне.\n• Размер приложения уменьшен почти до 200 МБ.",
+  "contentVersion": 252,
+  "minNativeVersionCode": 252,
+  "nativeFingerprint": "173df6b0fe58bd9ebdbef39b2a84f08e477458d9b9134319eae29c06730ffd37",
+  "contentManifestUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v252/content-manifest.json.gz",
+  "contentFilesBaseUrl": "https://raw.githubusercontent.com/DolphinSB1/renxie-grammar-audio/main/content/v252/files/"
 }
